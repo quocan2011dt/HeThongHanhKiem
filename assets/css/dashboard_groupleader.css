@@ -1,0 +1,185 @@
+<style>
+ /* Dashboard Content */
+        .selector-label {
+            color: #495057;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .week-select {
+            padding: 10px 15px;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: 'Roboto', sans-serif;
+            background: white;
+            min-width: 200px;
+            transition: border-color 0.3s ease;
+        }
+
+        .week-select:focus {
+            outline: none;
+            border-color: #2C7BE5;
+        }
+
+        .group-info {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-radius: 6px;
+            color: #495057;
+            font-weight: 500;
+        }
+
+        .members-section {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .section-header {
+            padding: 20px 30px;
+            border-bottom: 1px solid #e9ecef;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .section-title {
+            margin: 0;
+            color: #495057;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .btn-primary {
+            background: #2C7BE5;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #1e5bb8;
+        }
+
+        .btn-success {
+            background: #28a745;
+            color: white;
+        }
+
+        .btn-success:hover {
+            background: #218838;
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: #5a6268;
+        }
+
+        .btn-danger {
+            background: #dc3545;
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background: #c82333;
+        }
+
+        .btn-sm {
+            padding: 4px 8px;
+            font-size: 12px;
+        }
+
+        /* Table Styles */
+        .score-input {
+            width: 80px;
+            padding: 6px 10px;
+            border: 2px solid #e9ecef;
+            border-radius: 4px;
+            font-size: 14px;
+            text-align: center;
+            transition: border-color 0.3s ease;
+        }
+
+        .score-input:focus {
+            outline: none;
+            border-color: #2C7BE5;
+        }
+
+        .score-input.invalid {
+            border-color: #dc3545;
+        }
+
+        .notes-input {
+            width: 200px;
+            padding: 6px 10px;
+            border: 2px solid #e9ecef;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+            resize: vertical;
+            min-height: 35px;
+        }
+
+        .notes-input:focus {
+            outline: none;
+            border-color: #2C7BE5;
+        }
+
+        .score-display {
+            font-weight: 500;
+            color: #495057;
+        }
+
+        .notes-display {
+            color: #495057;
+            max-width: 200px;
+            word-wrap: break-word;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px 20px;
+            color: #6c757d;
+        }
+
+        .empty-state-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+            opacity: 0.5;
+        }
+
+        .empty-state-text {
+            font-size: 16px;
+            margin: 0;
+        }
+
+        /* Responsive Design */
+            .week-selector {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+    </style>

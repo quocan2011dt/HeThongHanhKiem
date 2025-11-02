@@ -1,0 +1,207 @@
+/* ===== DASHBOARD STUDENT SPECIFIC STYLES ===== */
+
+.student-info {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.info-item {
+    text-align: center;
+}
+
+.info-label {
+    display: block;
+    color: #6c757d;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.info-value {
+    display: block;
+    color: #2C7BE5;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Score Cards */
+.scores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.score-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.card-header {
+    background: #f8f9fa;
+    padding: 20px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.card-title {
+    margin: 0;
+    color: #495057;
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-icon {
+    font-size: 24px;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.score-display {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.score-number {
+    display: block;
+    font-size: 48px;
+    font-weight: 700;
+    color: #2C7BE5;
+    margin-bottom: 5px;
+}
+
+.score-label {
+    color: #6c757d;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.score-details {
+    border-top: 1px solid #e9ecef;
+    padding-top: 20px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.detail-label {
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.detail-value {
+    color: #495057;
+    font-weight: 500;
+}
+
+/* AI Feedback Section */
+.ai-feedback {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.feedback-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+}
+
+.feedback-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feedback-body {
+    padding: 25px;
+}
+
+.feedback-content {
+    color: #495057;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.feedback-empty {
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+}
+
+.feedback-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.feedback-tag {
+    background: #e3f2fd;
+    color: #1976d2;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.feedback-tag.positive {
+    background: #e8f5e8;
+    color: #2e7d32;
+}
+
+.feedback-tag.warning {
+    background: #fff3e0;
+    color: #f57c00;
+}
+
+.feedback-tag.negative {
+    background: #ffebee;
+    color: #d32f2f;
+}
+
+/* Responsive for student */
+@media (max-width: 768px) {
+    .student-info {
+        padding: 20px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .scores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+
+    .feedback-body {
+        padding: 20px;
+    }
+}

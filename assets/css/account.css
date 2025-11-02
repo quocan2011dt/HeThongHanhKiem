@@ -1,0 +1,44 @@
+/* ===== ACCOUNT PAGE SPECIFIC STYLES ===== */
+
+/* Trang account có thể dùng layout dashboard nên không cần style đặc biệt */
+/* Giữ lại các style đặc thù nếu có sau này */
+
+.account-info-card {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    font-weight: 500;
+    color: #495057;
+}
+
+.info-value {
+    color: #2C7BE5;
+    font-weight: 500;
+}
+
+/* Responsive cho account page */
+@media (max-width: 768px) {
+    .account-info-card {
+        margin: 0 15px;
+    }
+    
+    .info-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}

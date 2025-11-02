@@ -1,0 +1,104 @@
+/* ===== COMPLAINTS PAGE SPECIFIC STYLES ===== */
+
+.complaint-form-card {
+    max-width: 800px;
+    margin-bottom: 30px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.complaints-list-card {
+    margin-top: 30px;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status-in-progress {
+    background: #cce7ff;
+    color: #004085;
+}
+
+.status-resolved {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-rejected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Table styles specific for complaints */
+.complaints-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.complaints-table th {
+    background: #2C7BE5;
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+    font-weight: 500;
+}
+
+.complaints-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e9ecef;
+    vertical-align: middle;
+}
+
+.complaints-table tr:hover {
+    background: #f8f9fa;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 5px;
+}
+.complaints-table tbody {
+    background: #2C7BE5;
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+    font-weight: 500;
+}
+
+/* Responsive cho complaints page */
+@media (max-width: 768px) {
+    .complaint-form-card {
+        margin: 0 15px 30px 15px;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .table-container {
+        margin: 0 -15px;
+    }
+    
+    .complaints-table {
+        font-size: 14px;
+    }
+    
+    .complaints-table th,
+    .complaints-table td {
+        padding: 8px;
+    }
+}
